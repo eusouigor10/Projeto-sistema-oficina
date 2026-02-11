@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f4f9; padding: 40px; display: flex; flex-direction: column; align-items: center; }
+        form { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 550px; }
+        label { display: block; margin-top: 15px; font-weight: bold; color: #002d5b; }
+        input, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 1rem; }
+        button { background-color: #002d5b; color: white; border: none; padding: 15px; border-radius: 4px; cursor: pointer; width: 100%; font-weight: bold; margin-top: 20px; }
+        .btn-voltar { background-color: #6c757d; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <form action="/salvar_edicao", method="POST">
+        <input type="hidden" name="id" id="id" value="{{ cliente[0] }}">
+        <label>Nome: </label> <input type="text" name="nome" id="nome" value="{{ cliente[1] }}"> <br>
+        <label>CPF: </label> <input type="text" name="cpf" id="cpf" value="{{ cliente[2] }}"> <br>
+        <label>Telefone: </label> <input type="text" name="telefone" id="telefone" value="{{ cliente[3] }}"> <br>
+        <label>Endereço: </label> <input type="text" name="endereco" id="endereco" value="{{ cliente[4] }}"> <br>
+        <label>Data: </label> <input type="text" name="data" id="data" value="{{ cliente[7] }}">
+        <label>Serviço: </label> <textarea name="servico" rows="5" columns="50"
+        placeholder="Exemplo: &#10;- Troca de óleo (valor)&#10;- Alinhamento (valor)&#10;">{{cliente[5]}}</textarea> <br>
+        <button type="submit">SALVAR ALTERAÇÕES</button>
+    </form>
+    <form action="/ir_para_visualizacao" methods="GET" style="box-shadow: none; background: transparent; padding: 0; width: 100%; max-width: 550px;">
+        <button type="submit" class="btn-voltar">VOLTAR</button>
+    </form>
+</body>
+</html>

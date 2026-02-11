@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cliente</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f4f9; padding: 40px; display: flex; flex-direction: column; align-items: center; }
+        form { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 500px; }
+        p { font-size: 1.5rem; color: #002d5b; font-weight: bold; text-align: center; margin-top: 0; }
+        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 1rem; }
+        button { background-color: #002d5b; color: white; border: none; padding: 15px; border-radius: 4px; cursor: pointer; width: 100%; font-weight: bold; font-size: 1rem; margin-top: 10px; }
+        button:hover { background-color: #004a99; }
+        .btn-voltar { background-color: #6c757d; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <form action="/cadastrar_cliente" method="POST">
+        <p>CADASTRO DE CLIENTE</p>
+        <input type="text" id="nome" name="nome" placeholder="Nome"> <br>
+        <input type="tel" id="telefone" name="telefone" placeholder="Telefone"> <br>
+        <input type="text" id="cpf" name="cpf" placeholder="CPF"> <br>
+        <input type="text" id="endereco" name="endereco" placeholder="Endereço"> <br>
+        <input type="text" id="data" name="data" placeholder="Data"> <br>
+        <textarea name="servico" id="servico" rows="5" cols="50" 
+        placeholder="Exemplo: &#10;- Troca de óleo (valor)&#10;- Alinhamento (valor)&#10;"></textarea><br>
+        <button type="submit">Cadastrar</button>
+    </form>
+    <form action="/voltar_para_tela_inicial" method="GET" style="box-shadow: none; background: transparent; padding: 0;">
+        <button type="submit" class="btn-voltar">VOLTAR</button>
+    </form>
+</body>
+</html>

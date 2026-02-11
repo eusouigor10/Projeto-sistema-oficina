@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviço</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f9;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        label {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #002d5b;
+            display: block;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #002d5b;
+            padding-bottom: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #fdfdfd;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #333;
+            height: 250px;
+        }
+
+        button {
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #5a6268;
+        }
+
+        textarea[readonly] {
+            width: 100%;
+            padding: 15px;
+            background-color: #fdfdfd;
+            border: 1px solid #ddd;
+            white-space: pre-wrap;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <input type="hidden" name="id" id="id" text=" {{ cliente[0] }} ">
+        <label>Serviço de {{cliente[1]}}</label> <br>
+        <textarea name="servico" readonly>{{cliente[5]}}</textarea>
+    </form>
+    <form action="/ir_para_visualizacao" methods="GET"
+        style="box-shadow: none; background: transparent; padding: 0; width: 100%; max-width: 600px;">
+        <button type="submit">VOLTAR</button>
+    </form>
+</body>
+
+</html>
